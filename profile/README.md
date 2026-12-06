@@ -9,7 +9,7 @@ We are not trying to define one perfect way of teaching. We want different teach
 - **Telureo:** [telureo.com](https://telureo.com)
 - **Docs and whitepaper:** [docs.telureo.com](https://docs.telureo.com)
 - **Telureo Studio**, the app tutors go live with: [download](https://github.com/telureo/studio/releases/latest)
-- **Bittensor subnet 35**, the incentive layer for teaching: [@TelureoSubnet](https://x.com/TelureoSubnet)
+- **TTedu**, Bittensor subnet 35, the incentive layer for teaching: [subnet.telureo.com](https://subnet.telureo.com) · [@TTeduSubnet](https://x.com/TTeduSubnet)
 - **Follow us:** [X](https://x.com/TelureoOfficial) · [LinkedIn](https://www.linkedin.com/company/telureo)
 
 The name comes from the Greek *telos*, the purpose a thing grows toward.
